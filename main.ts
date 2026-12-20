@@ -1,0 +1,7 @@
+music.play(music.stringPlayable("C5 F G A G B D C ", 120), music.PlaybackMode.UntilDone)
+basic.showString(" I")
+basic.showIcon(IconNames.Heart)
+basic.showString(" U")
+cuteBot.moveTime(cuteBot.Direction.forward, 150, 10)
+record.startRecording(record.BlockingState.Blocking)
+record.playAudio(record.BlockingState.Blocking)
